@@ -1,63 +1,32 @@
-# SystemTron Data Science – Week 2
+# SystemTron Data Science Internship 🚀
 
-## 📌 Project Title
-Data Cleaning and Exploratory Data Analysis (EDA)
+Welcome to my **Data Science Internship repository at SystemTron**.
+
+This repository contains my practical work, assignments, datasets, notebooks, and learning progress throughout the internship.
+
+## 🛠️ Technologies & Tools
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+* Google Colab
+* Git & GitHub
 
 ## 🎯 Objective
-The objective of this project is to perform data cleaning and exploratory data analysis on a dataset using Python. The analysis focuses on identifying missing values, duplicate records, inconsistent data, outliers, and understanding patterns and relationships within the dataset.
 
-## 🛠️ Tools & Technologies
-- Python
-- Google Colab
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+The objective of this internship is to gain practical experience in Data Science by working with real-world datasets, performing data analysis and visualization, applying machine learning techniques, and developing practical solutions.
 
-## 📊 Dataset
-The project uses a CSV dataset for performing data cleaning and exploratory data analysis.
+## 📈 Learning Journey
 
-**Dataset:** `train.csv`
+This repository will be updated regularly as I complete new assignments and projects throughout the internship.
 
-## 🔄 Data Cleaning Steps
-The following data preprocessing techniques were performed:
+## 👨‍💻 Author
 
-- Loaded and inspected the dataset
-- Checked dataset shape and data types
-- Identified and handled missing values
-- Detected and removed duplicate rows
-- Standardized text values
-- Converted date columns where applicable
-- Detected and handled numerical outliers using the IQR method
-- Verified data types after cleaning
-- Compared data quality before and after cleaning
-- Saved the cleaned dataset as a CSV file
+**Balamurugan Ganesan**
 
-## 📈 Exploratory Data Analysis
-EDA was performed to understand the dataset using:
+Data Science Intern — SystemTron
 
-- Descriptive statistics
-- Missing value analysis
-- Numerical data analysis
-- Boxplots for outlier detection
-- Distribution and pattern analysis
-- Relationship analysis between variables
-
-## 🔍 Key Outcomes
-- Improved the quality and consistency of the dataset
-- Identified missing and duplicate records
-- Detected and handled potential outliers
-- Standardized inconsistent values
-- Generated useful insights through exploratory analysis
-
-## 📁 Project Files
-
-- `Week2_Data_Cleaning_EDA.ipynb` – Google Colab notebook containing the complete analysis
-- `train.csv` – Dataset used for the analysis
-
-## ✅ Conclusion
-The project demonstrates the complete workflow of data cleaning and exploratory data analysis using Python. The cleaned dataset is more suitable for further analysis and machine learning applications.
-
-## 👨‍💻 Internship
-**Program:** Data Science Internship  
-**Organization:** SystemTron
+⭐ Learning, building, and improving every week.
